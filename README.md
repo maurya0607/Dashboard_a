@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next-Gen Learning Dashboard
 
-## Getting Started
+A modern and responsive learning dashboard built with Next.js, Supabase, Tailwind CSS, and Framer Motion. The application provides a premium user experience with dynamic course management, smooth animations, and a scalable architecture powered by server-side data fetching.
 
-First, run the development server:
+## Key Features
+
+* Modern Bento Grid Dashboard Layout
+* Dark Mode User Interface
+* Dynamic Course Data Integration with Supabase
+* Animated Progress Tracking
+* Smooth Framer Motion Interactions
+* Responsive Design for Desktop, Tablet, and Mobile
+* Loading Skeletons and Error Handling
+* Server-Side Data Fetching using Next.js App Router
+
+## Technology Stack
+
+* Next.js (App Router)
+* TypeScript
+* Supabase
+* Tailwind CSS
+* Framer Motion
+* Lucide React
+
+## Live Demo
+
+https://dashboardas.vercel.app/
+
+## Repository
+
+https://github.com/maurya0607/Dashboard_a
+
+## Installation
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Environment Variables
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Create a `.env.local` file and configure the following variables:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```env
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+```
 
-## Learn More
+## Architecture
 
-To learn more about Next.js, take a look at the following resources:
+The application uses Next.js Server Components to securely fetch course data from Supabase. This approach improves performance, reduces client-side overhead, and ensures a scalable data-fetching strategy.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Vishal Maurya**
+B.Tech Computer Science & Engineering
+Frontend Developer
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
